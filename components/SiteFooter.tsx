@@ -169,6 +169,22 @@ export function SiteFooter() {
             </Link>
           </div>
         </div>
+
+        {/* Developer Credit */}
+        <div
+          data-footer-item
+          className="mt-6 pt-5 border-t border-white/10 text-center text-xs text-white/60"
+        >
+          Developed by{" "}
+          <a
+            href="https://rs21rohit.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-gold hover:text-white underline underline-offset-4 decoration-gold/40 hover:decoration-white transition-colors"
+          >
+            Rohit Singh
+          </a>
+        </div>
       </div>
     </footer>
   );
