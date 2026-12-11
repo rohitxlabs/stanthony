@@ -2,7 +2,9 @@
 
 import { useRef } from "react";
 import Link from "next/link";
-import { ArrowRight, ArrowUp, GraduationCap, Mail, MapPin, Phone } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, ArrowUp, Mail, MapPin, Phone } from "lucide-react";
+import schoolLogo from "@/public/picture/hdb logo.jpeg";
 import { NAV_ITEMS, SCHOOL_INFO } from "@/lib/school-data";
 import { gsap, MOTION_TOKENS, useIsomorphicLayoutEffect } from "@/lib/gsap";
 
@@ -67,8 +69,12 @@ export function SiteFooter() {
           {/* Brand Column */}
           <div data-footer-item className="md:col-span-5 space-y-4">
             <div className="flex items-center gap-3.5">
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 text-gold border border-gold/25 shrink-0">
-                <GraduationCap className="h-6 w-6" aria-hidden="true" />
+              <span className="flex h-14 w-12 items-center justify-center rounded-xl bg-white p-1.5 border border-gold/40 shadow-sm shrink-0">
+                <Image
+                  src={schoolLogo}
+                  alt="Saint Anthony's School, Haldibari official crest"
+                  className="h-full w-auto object-contain"
+                />
               </span>
               <div>
                 <h2 className="font-serif text-2xl sm:text-3xl font-normal tracking-tight text-white">

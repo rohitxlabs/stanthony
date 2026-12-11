@@ -2,8 +2,10 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ArrowRight, GraduationCap, Menu, X } from "lucide-react";
+import { ArrowRight, Menu, X } from "lucide-react";
+import schoolLogo from "@/public/picture/hdb logo.jpeg";
 import { NAV_ITEMS, SCHOOL_INFO } from "@/lib/school-data";
 import { useIntroNav } from "@/components/IntroNavContext";
 import { ScrollProgressBar } from "@/components/motion/ScrollProgressBar";
@@ -56,8 +58,13 @@ export function SiteHeader() {
             tabIndex={showHeader ? undefined : -1}
             className="flex items-center gap-3 group shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy rounded-md"
           >
-            <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-navy/5 text-navy border border-navy/10 transition-colors group-hover:bg-navy group-hover:text-gold">
-              <GraduationCap className="h-5 w-5" aria-hidden="true" />
+            <span className="flex h-11 w-10 items-center justify-center shrink-0">
+              <Image
+                src={schoolLogo}
+                alt="Saint Anthony's School, Haldibari official crest"
+                className="h-11 w-auto object-contain"
+                preload
+              />
             </span>
             <span className="flex flex-col">
               <span className="font-serif text-base sm:text-lg font-medium tracking-tight text-navy-ink leading-tight">
