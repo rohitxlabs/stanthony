@@ -169,7 +169,7 @@ export default function ContactPage() {
       <CallToAction
         eyebrow="Admissions Open"
         title="Considering Saint Anthony's for your child?"
-        subtitle="Review our Nursery to Class X admission process, required documents, and FAQs."
+        subtitle="Review our Nursery to Class XII admission process, required documents, and FAQs."
         primaryLabel="View admissions"
         primaryHref="/admissions"
         secondaryLabel="Browse school gallery"

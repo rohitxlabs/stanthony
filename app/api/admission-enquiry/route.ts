@@ -65,7 +65,7 @@ export async function POST(request: Request) {
     fieldErrors.studentName = "Please enter the student's full name.";
   }
   if (!ALLOWED_GRADES.has(grade)) {
-    fieldErrors.grade = "Please select a valid class from Nursery to Class X.";
+    fieldErrors.grade = "Please select a valid class from Nursery to Class XII.";
   }
   if (!isValidPhone(phone)) {
     fieldErrors.phone = "Please enter a valid 10-digit contact phone number.";

@@ -15,11 +15,11 @@ import {
 const EVENT_STORIES = [
   {
     category: "INVENTIA 2.0 Expo",
-    title: "Robotics Rovers & Working Models",
+    title: "Robotics & Working Models",
     description:
-      "Students across Mathematics, Biology, Chemistry, Physics, and Computer Science demonstrate wireless rovers and interactive prototypes in the Devnagar courtyard.",
-    image: "/picture/164372.jpg",
-    alt: "Students operating wireless robotic rovers in front of Saint Anthony's School",
+      "Students across Mathematics, Biology, Chemistry, Physics, and Computer Science demonstrate motorized robotics and interactive prototypes in the Devnagar courtyard.",
+    image: "/picture/164350.jpg",
+    alt: "Students demonstrating a motorized robot along a track in front of spectators",
     href: "/events?category=INVENTIA+2.0+Expo",
   },
   {
@@ -36,8 +36,8 @@ const EVENT_STORIES = [
     title: "Classical Dance & Stage Arts",
     description:
       "Expressive choreography, acrobatic formations, and festive ensembles bring music and tradition onto the campus stage.",
-    image: "/picture/164376.jpg",
-    alt: "Students in classical dance attire performing on the INVENTIA 2.0 stage",
+    image: "/picture/164383.jpg",
+    alt: "Students in classical dance attire performing on the school stage",
     href: "/events?category=Cultural+%26+Stage",
   },
   {

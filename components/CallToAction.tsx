@@ -16,7 +16,7 @@ interface CallToActionProps {
 export function CallToAction({
   eyebrow = "Your Child's Next Chapter",
   title = "Give your child the best start.",
-  subtitle = "A place to feel known, to discover strengths, and to grow with confidence from Nursery to Class X.",
+  subtitle = "A place to feel known, to discover strengths, and to grow with confidence from Nursery to Class XII.",
   primaryLabel = "Explore admissions",
   primaryHref = "/admissions",
   secondaryLabel = "Contact school office",

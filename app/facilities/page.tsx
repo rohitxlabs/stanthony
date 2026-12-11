@@ -42,8 +42,8 @@ const FACILITY_SHOWCASES = [
     title: "Science, AI & Robotics Demonstrations",
     description:
       "From biology and physics models to wireless rovers, sensor prototypes, and aerial drone demonstrations, learners explore engineering principles hands-on.",
-    image: "/picture/164372.jpg",
-    alt: "Students operating wireless robotic rovers in the Saint Anthony's School courtyard",
+    image: "/picture/164349.jpg",
+    alt: "Students operating a custom robotics project in the Saint Anthony's School courtyard",
   },
   {
     id: "sports",
@@ -74,8 +74,8 @@ export default function FacilitiesPage() {
         eyebrow={`Our Campus • ${SCHOOL_INFO.locationShort}`}
         title="Spaces built for discovery and growth."
         subtitle="Every corner of Saint Anthony's School supports hands-on learning, teamwork, athletics, and creative expression."
-        image="/picture/164377.jpg"
-        imageAlt="Saint Anthony's School building and courtyard in Devnagar during INVENTIA 2.0"
+        image="/picture/164381.jpg"
+        imageAlt="Saint Anthony's School building and courtyard in Devnagar"
       />
 
       <section className="bg-white py-16 md:py-24">

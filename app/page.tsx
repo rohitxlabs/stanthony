@@ -117,7 +117,7 @@ export default function HomePage() {
                 Welcome to {SCHOOL_INFO.name}, {SCHOOL_INFO.locationShort}. Since{" "}
                 {SCHOOL_INFO.established}, our campus has been built around a simple conviction:
                 education should nurture both the mind and the heart, helping each student grow
-                from Nursery through Class X with confidence and integrity.
+                from Nursery through Class XII with confidence and integrity.
               </p>
               <blockquote
                 data-animate="item"
@@ -226,7 +226,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="A Journey For Every Age"
               title="Growing together, every step of the way."
-              subtitle="Structured academic progression from Nursery through Class X, combining foundational mastery with hands-on inquiry."
+              subtitle="Structured academic progression from Nursery through Class XII, combining foundational mastery with hands-on inquiry."
             />
           </AnimateReveal>
 
@@ -307,8 +307,8 @@ export default function HomePage() {
               className="group lg:col-span-7 relative overflow-hidden rounded-2xl border border-cream-border bg-white shadow-sm"
             >
               <ImageMaskReveal
-                src="/picture/164377.jpg"
-                alt="Saint Anthony's School building and courtyard in Devnagar during INVENTIA 2.0"
+                src="/picture/164381.jpg"
+                alt="Students and guests gathered in the Saint Anthony's School courtyard in Devnagar"
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 className="aspect-[16/10] lg:h-[380px] rounded-none border-0 shadow-none"
                 imageClassName="object-cover object-top"

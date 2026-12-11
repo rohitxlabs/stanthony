@@ -20,6 +20,8 @@ export const ALLOWED_GRADES = new Set([
   "Class VIII",
   "Class IX",
   "Class X",
+  "Class XI",
+  "Class XII",
 ]);
 
 export const ALLOWED_CONTACT_TOPICS = new Set([

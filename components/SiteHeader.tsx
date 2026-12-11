@@ -45,7 +45,7 @@ export function SiteHeader() {
             A world of possibility. A community of belonging.
           </p>
           <p className="hidden sm:block text-white/75 tracking-wide">
-            {SCHOOL_INFO.locationShort} • Nursery to Class X • Est. {SCHOOL_INFO.established}
+            {SCHOOL_INFO.locationShort} • Nursery to Class XII • Est. {SCHOOL_INFO.established}
           </p>
         </div>
       </div>

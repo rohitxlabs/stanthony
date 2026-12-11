@@ -11,7 +11,7 @@ import { SCHOOL_INFO } from "@/lib/school-data";
 export const metadata: Metadata = {
   title: "Academics",
   description:
-    "Explore the Nursery to Class X academic philosophy, teaching methodology, curriculum departments, assessment approach, and co-curricular learning at Saint Anthony's School.",
+    "Explore the Nursery to Class XII academic philosophy, teaching methodology, curriculum departments, assessment approach, and co-curricular learning at Saint Anthony's School.",
 };
 
 const METHODOLOGY_PILLARS = [
@@ -78,10 +78,10 @@ const STAGE_DETAILS = [
   },
   {
     id: "high-school",
-    eyebrow: "Classes VI – X",
-    title: "Middle & High School",
+    eyebrow: "Classes VI – XII",
+    title: "Middle & Senior School",
     description:
-      "Focused preparation toward Class X milestones paired with real-world project exhibitions in science, robotics, computer programming, and commerce.",
+      "Focused preparation toward Class X and XII board milestones paired with real-world project exhibitions in science, robotics, computer programming, and commerce.",
     highlights: [
       "Subject depth across Sciences, Mathematics, Humanities, and Commerce",
       "Working model research showcased at INVENTIA 2.0",
@@ -119,7 +119,7 @@ export default function AcademicsPage() {
       <PageHero
         eyebrow={`Academics • ${SCHOOL_INFO.grades}`}
         title="Curious minds, strong foundations."
-        subtitle="A thoughtful academic progression from Nursery to Class X that pairs conceptual clarity with hands-on exploration."
+        subtitle="A thoughtful academic progression from Nursery to Class XII that pairs conceptual clarity with hands-on exploration."
         image="/picture/164352.jpg"
         imageAlt="Students presenting computer science projects at Saint Anthony's School"
       />
@@ -160,7 +160,7 @@ export default function AcademicsPage() {
         </div>
       </section>
 
-      {/* Learning Stages (Nursery to Class X) */}
+      {/* Learning Stages (Nursery to Class XII) */}
       <section className="bg-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 md:space-y-24">
           {STAGE_DETAILS.map((stage, idx) => (

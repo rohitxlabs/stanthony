@@ -8,7 +8,7 @@ export const SCHOOL_INFO = {
   shortName: "ST. ANTHONY'S SCHOOL",
   tagline: "LEARN • GROW • INSPIRE",
   established: "2015",
-  grades: "Nursery to Class X",
+  grades: "Nursery to Class XII",
   locationShort: "Devnagar, Haldibari Hat",
   addressLine: "Devnagar, Haldibari Hat (Contact office for directions)",
   hours: "Monday – Saturday • School Office Hours (Enquire for schedule)",
@@ -33,7 +33,7 @@ export const KEY_HIGHLIGHTS = [
     label: "Established in Devnagar",
   },
   {
-    value: "Nursery–X",
+    value: "Nursery–XII",
     label: "Complete schooling journey",
   },
   {
@@ -75,7 +75,7 @@ export const DIFFERENCE_PILLARS = [
     icon: "cap" as const,
     title: "Strong foundations",
     description:
-      "Clear academic progression from Nursery through Class X with thoughtful feedback and steady guidance.",
+      "Clear academic progression from Nursery through Class XII with thoughtful feedback and steady guidance.",
   },
   {
     icon: "compass" as const,
@@ -106,8 +106,8 @@ export const ACADEMIC_STAGES = [
   },
   {
     id: "high-school",
-    title: "Middle & High School",
-    subtitle: "Classes VI – X • Deeper analytical thinking, STEM innovation, and readiness for board milestones.",
+    title: "Middle & Senior School",
+    subtitle: "Classes VI – XII • Deeper analytical thinking, STEM innovation, and readiness for board milestones.",
     image: "/picture/164346.jpg",
     alt: "Senior students presenting their Smart City model at INVENTIA 2.0",
     href: "/academics#high-school",
@@ -172,8 +172,8 @@ export const FEATURED_EVENTS = [
     title: "Cultural, Stage & Children's Day",
     description:
       "Classical dance, acrobatic formations, festive ensembles, and Children's Day celebrations on the school stage.",
-    image: "/picture/164376.jpg",
-    alt: "Students performing classical dance on the school stage in Devnagar",
+    image: "/picture/164383.jpg",
+    alt: "Students in classical dance attire concluding their performance on the school stage",
     href: "/events?category=Cultural+%26+Stage",
   },
 ];
@@ -191,7 +191,7 @@ export const ILLUSTRATIVE_TESTIMONIALS = [
   },
   {
     quote:
-      "From the early years through high school, teachers know each student personally and foster a sense of belonging across houses, classrooms, and activities.",
+      "From the early years through senior school, teachers know each student personally and foster a sense of belonging across houses, classrooms, and activities.",
     attribution: "ILLUSTRATIVE PLACEHOLDER • FAMILY FEEDBACK",
   },
 ];

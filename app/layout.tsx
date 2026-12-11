@@ -22,16 +22,16 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: `${SCHOOL_INFO.name} | Devnagar, Haldibari Hat (Nursery to Class X)`,
+    default: `${SCHOOL_INFO.name} | Devnagar, Haldibari Hat (Nursery to Class XII)`,
     template: `%s | ${SCHOOL_INFO.name}`,
   },
   description:
-    "Saint Anthony's School in Devnagar, Haldibari Hat (Est. 2015) — nurturing curious minds from Nursery to Class X through strong academics, science & robotics innovation, sports, and cultural values.",
+    "Saint Anthony's School in Devnagar, Haldibari Hat (Est. 2015) — nurturing curious minds from Nursery to Class XII through strong academics, science & robotics innovation, sports, and cultural values.",
   keywords: [
     "Saint Anthony's School",
     "St. Anthony's School Devnagar",
     "Haldibari Hat school",
-    "Nursery to Class X",
+    "Nursery to Class XII",
     "INVENTIA 2.0",
     "School Admissions",
   ],

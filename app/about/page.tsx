@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 const CORE_OBJECTIVES = [
-  "Cultivate strong foundational literacy, numeracy, and scientific curiosity from Nursery to Class X.",
+  "Cultivate strong foundational literacy, numeracy, and scientific curiosity from Nursery to Class XII.",
   "Encourage hands-on creativity and teamwork through academic expos such as INVENTIA 2.0.",
   "Build sportsmanship, house camaraderie, and resilience across athletics and stage arts.",
   "Foster empathy, discipline, and mutual respect among learners, teachers, and families.",
@@ -71,7 +71,7 @@ export default function AboutPage() {
               <p data-animate="item" className="text-[15px] sm:text-base leading-relaxed text-slate-body">
                 Established in {SCHOOL_INFO.established}, {SCHOOL_INFO.name} at{" "}
                 {SCHOOL_INFO.locationShort} guides students from their earliest steps in Nursery
-                through Class X. Across sunlit classroom wings, courtyard gatherings, and working
+                through Class XII. Across sunlit classroom wings, courtyard gatherings, and working
                 model exhibitions, learners are encouraged to question thoughtfully and take pride in
                 their effort.
               </p>
@@ -195,7 +195,7 @@ export default function AboutPage() {
                 </div>
                 <h3 className="mt-5 font-serif text-xl font-medium text-ink">Our Mission</h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-slate-body">
-                  To pair strong academic foundations from Nursery to Class X with hands-on
+                  To pair strong academic foundations from Nursery to Class XII with hands-on
                   experimentation, athletics, and cultural expression.
                 </p>
               </div>
@@ -239,7 +239,7 @@ export default function AboutPage() {
             <SectionHeading
               eyebrow="Why Choose Saint Anthony's"
               title="Small moments. Lifelong impact."
-              subtitle="Six pillars shaping everyday student life from Nursery through Class X."
+              subtitle="Six pillars shaping everyday student life from Nursery through Class XII."
             />
           </AnimateReveal>
 

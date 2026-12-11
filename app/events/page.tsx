@@ -41,8 +41,8 @@ export default function EventsPage() {
         eyebrow="Life at Saint Anthony's School"
         title="Celebrating moments, creating memories."
         subtitle="Explore authentic event photography from INVENTIA 2.0, Annual Sports, stage celebrations, floral rangoli, and student-led activities."
-        image="/picture/164376.jpg"
-        imageAlt="Students performing classical dance on the INVENTIA 2.0 stage in Devnagar"
+        image="/picture/164321.jpg"
+        imageAlt="Students performing a cultural tableau on the Saint Anthony's School stage"
       />
 
       {/* Event Highlights Overview */}
@@ -102,7 +102,7 @@ export default function EventsPage() {
       <CallToAction
         eyebrow="Join Our Community"
         title="Experience campus life at Saint Anthony's."
-        subtitle="Explore our Nursery to Class X admissions process or arrange a visit to Devnagar."
+        subtitle="Explore our Nursery to Class XII admissions process or arrange a visit to Devnagar."
         primaryLabel="Explore admissions"
         primaryHref="/admissions"
         secondaryLabel="Contact school office"

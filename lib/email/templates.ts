@@ -42,7 +42,7 @@ function wrapEmailShell(title: string, badge: string, bodyHtml: string, submitte
                 Saint Anthony&rsquo;s School
               </h1>
               <p style="margin:4px 0 0 0;font-size:13px;color:#D6E2EC;">
-                Devnagar, Haldibari Hat &bull; Nursery to Class X
+                Devnagar, Haldibari Hat &bull; Nursery to Class XII
               </p>
             </td>
           </tr>

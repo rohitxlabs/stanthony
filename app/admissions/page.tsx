@@ -12,7 +12,7 @@ import { SCHOOL_INFO } from "@/lib/school-data";
 export const metadata: Metadata = {
   title: "Admissions",
   description:
-    "Admissions information, process, eligibility, documents, FAQs, and enquiry form for Nursery to Class X at Saint Anthony's School, Devnagar, Haldibari Hat.",
+    "Admissions information, process, eligibility, documents, FAQs, and enquiry form for Nursery to Class XII at Saint Anthony's School, Devnagar, Haldibari Hat.",
 };
 
 const ADMISSION_STEPS = [
@@ -21,7 +21,7 @@ const ADMISSION_STEPS = [
     step: "Step 01",
     title: "Submit Enquiry",
     description:
-      "Share your child's details and target class (Nursery to Class X) via the enquiry form or at the campus office.",
+      "Share your child's details and target class (Nursery to Class XII) via the enquiry form or at the campus office.",
   },
   {
     icon: School,
@@ -49,7 +49,7 @@ const ADMISSION_STEPS = [
 const REQUIRED_DOCUMENTS = [
   "Official Birth Certificate of the student (photocopy & original for verification)",
   "Recent passport-size photographs of the student and parents/guardians",
-  "Previous school progress report and Transfer Certificate (for Class I to X transfers)",
+  "Previous school progress report and Transfer Certificate (for Class I to XII transfers)",
   "Parent / Guardian residential and identity verification documents",
 ];
 
@@ -57,7 +57,7 @@ const ADMISSION_FAQS: FAQItem[] = [
   {
     question: "Which classes are offered at Saint Anthony's School?",
     answer:
-      "Saint Anthony's School at Devnagar, Haldibari Hat offers schooling from Nursery through Class X across Early Years, Primary, and Middle & High School stages.",
+      "Saint Anthony's School at Devnagar, Haldibari Hat offers schooling from Nursery through Class XII across Early Years, Primary, and Middle & Senior School stages.",
   },
   {
     question: "How can parents confirm admission dates, age eligibility, and fee details?",
@@ -167,7 +167,7 @@ export default function AdmissionsPage() {
                   Eligibility, Dates &amp; Fee Information
                 </h3>
                 <p className="text-sm leading-relaxed text-slate-body">
-                  Admissions are open across <span className="font-semibold text-ink">Nursery to Class X</span>{" "}
+                  Admissions are open across <span className="font-semibold text-ink">Nursery to Class XII</span>{" "}
                   subject to seat availability and age-appropriate interaction.
                 </p>
                 <p className="text-sm leading-relaxed text-slate-body">
@@ -192,7 +192,7 @@ export default function AdmissionsPage() {
               <AnimateReveal>
                 <SectionHeading
                   eyebrow="Admission Enquiry Form"
-                  title="Enquire for Nursery to Class X."
+                  title="Enquire for Nursery to Class XII."
                   subtitle="Complete the form to register your interest and prepare for your campus interaction."
                 />
               </AnimateReveal>

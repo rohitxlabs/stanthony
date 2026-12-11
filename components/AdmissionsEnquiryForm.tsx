@@ -17,6 +17,8 @@ const GRADE_OPTIONS = [
   "Class VIII",
   "Class IX",
   "Class X",
+  "Class XI",
+  "Class XII",
 ];
 
 interface FormValues {
@@ -263,7 +265,7 @@ export function AdmissionsEnquiryForm({ compact = false }: { compact?: boolean }
             aria-invalid={Boolean(errors.grade)}
             className="w-full rounded-md border border-cream-border bg-cream/35 px-3.5 py-2.5 text-sm text-ink focus:border-navy focus:bg-white focus:outline-none disabled:opacity-60"
           >
-            <option value="">Select class (Nursery – X)</option>
+            <option value="">Select class (Nursery – XII)</option>
             {GRADE_OPTIONS.map((g) => (
               <option key={g} value={g}>
                 {g}
@@ -342,7 +344,7 @@ export function AdmissionsEnquiryForm({ compact = false }: { compact?: boolean }
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
         <p className="text-xs text-slate-muted">
-          Admissions open from Nursery to Class X.
+          Admissions open from Nursery to Class XII.
         </p>
         <button
           type="submit"
