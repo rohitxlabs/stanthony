@@ -7,7 +7,7 @@ export const SCHOOL_INFO = {
   name: "Saint Anthony's School",
   shortName: "ST. ANTHONY'S SCHOOL",
   tagline: "LEARN • GROW • INSPIRE",
-  established: "1995",
+  established: "2015",
   grades: "Nursery to Class X",
   locationShort: "Devnagar, Haldibari Hat",
   addressLine: "Devnagar, Haldibari Hat (Contact office for directions)",
@@ -29,7 +29,7 @@ export const NAV_ITEMS: NavItem[] = [
 
 export const KEY_HIGHLIGHTS = [
   {
-    value: "1995",
+    value: "2015",
     label: "Established in Devnagar",
   },
   {

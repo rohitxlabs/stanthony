@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: `%s | ${SCHOOL_INFO.name}`,
   },
   description:
-    "Saint Anthony's School in Devnagar, Haldibari Hat (Est. 1995) — nurturing curious minds from Nursery to Class X through strong academics, science & robotics innovation, sports, and cultural values.",
+    "Saint Anthony's School in Devnagar, Haldibari Hat (Est. 2015) — nurturing curious minds from Nursery to Class X through strong academics, science & robotics innovation, sports, and cultural values.",
   keywords: [
     "Saint Anthony's School",
     "St. Anthony's School Devnagar",

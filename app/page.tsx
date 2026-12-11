@@ -174,7 +174,7 @@ export default function HomePage() {
               >
                 <div>
                   <AnimatedCounter
-                    value="1995"
+                    value="2015"
                     className="font-serif text-3xl text-navy font-normal"
                   />
                   <p className="mt-1 text-xs text-slate-muted">Year established</p>

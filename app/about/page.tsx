@@ -17,7 +17,7 @@ import {
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Discover the heritage, vision, mission, Founder Secretary's message, leadership, four student houses, and educators of Saint Anthony's School, Devnagar, Haldibari Hat (Est. 1995).",
+    "Discover the heritage, vision, mission, Founder Secretary's message, leadership, four student houses, and educators of Saint Anthony's School, Devnagar, Haldibari Hat (Est. 2015).",
 };
 
 const CORE_OBJECTIVES = [
