@@ -88,8 +88,8 @@ export default function HomePage() {
               />
               <div className="hidden md:block absolute -bottom-2 right-0 lg:-right-6 w-[46%] z-10">
                 <ImageMaskReveal
-                  src="/picture/164379.jpg"
-                  alt="Faculty, leadership, and students gathered at the Devnagar campus courtyard"
+                  src="/picture/164324.jpg"
+                  alt="Educators and honored guests lighting the ceremonial lamp on stage"
                   sizes="25vw"
                   className="aspect-[3/2] rounded-xl border-4 border-white shadow-[0_18px_40px_rgba(16,42,67,0.16)]"
                   imageClassName="object-cover object-top"

@@ -21,8 +21,8 @@ export default function ContactPage() {
         eyebrow="Contact & Campus Visit"
         title="We welcome your family to Devnagar."
         subtitle="Reach out with questions regarding admissions, academics, or arranging a guided visit to our school."
-        image="/picture/164378.jpg"
-        imageAlt="Faculty and students gathered in front of Saint Anthony's School, Devnagar"
+        image="/picture/164348.jpg"
+        imageAlt="Educator and student at the campus welcome arch of Saint Anthony's School"
       />
 
       <section className="bg-cream py-16 md:py-24">

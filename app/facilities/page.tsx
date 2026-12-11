@@ -22,7 +22,7 @@ const FACILITY_SHOWCASES = [
     title: "Multi-Story Classrooms & Open Courtyard",
     description:
       "Multi-level classroom wings wrap around a sunlit central courtyard in Devnagar, supporting daily academic lessons, morning assemblies, and school-wide exhibitions.",
-    image: "/picture/164378.jpg",
+    image: "/picture/164381.jpg",
     alt: "Multi-story campus building and courtyard at Saint Anthony's School, Devnagar",
   },
   {

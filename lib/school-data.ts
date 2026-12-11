@@ -156,8 +156,8 @@ export const FEATURED_EVENTS = [
     title: "INVENTIA 2.0 Knowledge & Innovation Expo",
     description:
       "Students across Mathematics, Biology, Chemistry, Physics, Computer Science, AI & Robotics, and Commerce showcase working models.",
-    image: "/picture/164371.jpg",
-    alt: "Students flying drones in front of Saint Anthony's School during INVENTIA 2.0",
+    image: "/picture/164346.jpg",
+    alt: "Students presenting a Smart City working model during INVENTIA 2.0",
     href: "/events?category=INVENTIA+2.0+Expo",
   },
   {

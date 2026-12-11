@@ -228,8 +228,8 @@ export function HeroEntrance() {
       >
         <div ref={mountSettleRef} className="relative w-full h-full will-change-transform">
           <Image
-            src="/picture/164371.jpg"
-            alt="Saint Anthony's School campus building in Devnagar with students in the courtyard"
+            src="/picture/164381.jpg"
+            alt="Students and faculty gathered in front of the Saint Anthony's School building in Devnagar"
             fill
             preload
             fetchPriority="high"

@@ -34,8 +34,8 @@ export default function AboutPage() {
         eyebrow={`About ${SCHOOL_INFO.shortName} • Est. ${SCHOOL_INFO.established}`}
         title="Rooted in values, growing with purpose."
         subtitle={`Serving families in ${SCHOOL_INFO.locationShort} from ${SCHOOL_INFO.grades} with a balanced commitment to academic strength, creativity, and character.`}
-        image="/picture/164379.jpg"
-        imageAlt="Faculty and students gathered in front of Saint Anthony's School at Devnagar"
+        image="/picture/164318.jpg"
+        imageAlt="Educators and guests gathered on stage at Saint Anthony's School"
       />
 
       {/* Verified Highlights Strip */}

@@ -31,30 +31,6 @@ export const EVENT_CATEGORIES: EventCategory[] = [
 
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
-    id: "164371",
-    src: "/picture/164371.jpg",
-    alt: "Students piloting two drones over the Saint Anthony's School campus building in Devnagar during INVENTIA 2.0",
-    title: "Drone Flight Demonstration",
-    caption: "Students piloting dual quadcopters above the Devnagar campus courtyard during INVENTIA 2.0.",
-    category: "INVENTIA 2.0 Expo",
-    width: 3936,
-    height: 2624,
-    featuredOnHome: true,
-    layoutSpan: "wide",
-  },
-  {
-    id: "164379",
-    src: "/picture/164379.jpg",
-    alt: "Faculty, leadership, and students gathered in front of Saint Anthony's School building at Devnagar",
-    title: "INVENTIA 2.0 Campus Inauguration",
-    caption: "Educators and young learners celebrating the opening of the academic expo in the central courtyard.",
-    category: "Campus & Celebrations",
-    width: 6000,
-    height: 4000,
-    featuredOnHome: true,
-    objectPosition: "top",
-  },
-  {
     id: "164331",
     src: "/picture/164331.jpg",
     alt: "Student medalists and winners posing with trophies at Saint Anthony's School Annual Sports",
@@ -538,17 +514,6 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     category: "INVENTIA 2.0 Expo",
     width: 3936,
     height: 2624,
-  },
-  {
-    id: "164378",
-    src: "/picture/164378.jpg",
-    alt: "Teachers, leadership, and students gathered at the INVENTIA 2.0 ceremony ribbon launch",
-    title: "Community Ribbon & Balloon Launch",
-    caption: "A joyful moment uniting teachers and learners at the Devnagar campus.",
-    category: "Campus & Celebrations",
-    width: 6000,
-    height: 4000,
-    objectPosition: "top",
   },
   {
     id: "164381",
