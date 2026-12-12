@@ -12,7 +12,7 @@ import { SCHOOL_INFO } from "@/lib/school-data";
 export const metadata: Metadata = {
   title: "Admissions",
   description:
-    "Admissions information, process, eligibility, documents, FAQs, and enquiry form for Nursery to Class XII at Saint Anthony's School, Devnagar, Haldibari Hat.",
+    "Admissions information, process, eligibility, documents, FAQs, and enquiry form for Nursery to Class XII at Saint Anthony's School, Haldibari.",
 };
 
 const ADMISSION_STEPS = [
@@ -28,7 +28,7 @@ const ADMISSION_STEPS = [
     step: "Step 02",
     title: "Campus Visit & Interaction",
     description:
-      "Meet our educators at Devnagar, tour learning spaces, and complete an age-appropriate student interaction.",
+      "Meet our educators at Haldibari, tour learning spaces, and complete an age-appropriate student interaction.",
   },
   {
     icon: ClipboardCheck,
@@ -57,7 +57,7 @@ const ADMISSION_FAQS: FAQItem[] = [
   {
     question: "Which classes are offered at Saint Anthony's School?",
     answer:
-      "Saint Anthony's School at Devnagar, Haldibari Hat offers schooling from Nursery through Class XII across Early Years, Primary, and Middle & Senior School stages.",
+      "Saint Anthony's School at Haldibari offers schooling from Nursery to Class XII across Early Years, Primary, and Middle & Senior School stages.",
   },
   {
     question: "How can parents confirm admission dates, age eligibility, and fee details?",
@@ -65,7 +65,7 @@ const ADMISSION_FAQS: FAQItem[] = [
       "Exact admission schedules, age eligibility cut-offs per grade, and applicable fee structures are confirmed directly by our campus office so families receive accurate, up-to-date guidance.",
   },
   {
-    question: "Can families visit the Devnagar campus before applying?",
+    question: "Can families visit the Haldibari campus before applying?",
     answer:
       "Yes. Parents are welcome to arrange a visit through the enquiry form below or via our Contact page to tour our campus and meet our faculty.",
   },
@@ -135,7 +135,7 @@ export default function AdmissionsPage() {
                 <SectionHeading
                   eyebrow="Eligibility & Checklist"
                   title="Preparing your application."
-                  subtitle="Helpful guidelines before visiting the Devnagar admissions office."
+                  subtitle="Helpful guidelines before visiting the Haldibari admissions office."
                 />
               </div>
 
@@ -233,7 +233,7 @@ export default function AdmissionsPage() {
 
       <CallToAction
         eyebrow="Visit Saint Anthony's School"
-        title="Experience our Devnagar campus first-hand."
+        title="Experience our Haldibari campus first-hand."
         subtitle="Explore upcoming events, browse our campus gallery, or reach out to our office."
         primaryLabel="Contact school office"
         primaryHref="/contact"

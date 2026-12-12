@@ -102,7 +102,7 @@ export default function EventsPage() {
       <CallToAction
         eyebrow="Join Our Community"
         title="Experience campus life at Saint Anthony's."
-        subtitle="Explore our Nursery to Class XII admissions process or arrange a visit to Devnagar."
+        subtitle="Explore our Nursery to Class XII admissions process or arrange a visit to Haldibari."
         primaryLabel="Explore admissions"
         primaryHref="/admissions"
         secondaryLabel="Contact school office"

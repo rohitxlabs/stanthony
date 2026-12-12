@@ -80,7 +80,7 @@ export default function HomePage() {
             <div className="lg:col-span-6 relative pb-0 md:pb-12">
               <ImageMaskReveal
                 src="/picture/principal.jpg"
-                alt="Founder Secretary of Saint Anthony's School at her desk in Devnagar"
+                alt="Founder Secretary of Saint Anthony's School at her desk in Haldibari"
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="aspect-[4/3] rounded-xl border border-cream-border shadow-[0_14px_38px_rgba(16,42,67,0.1)]"
                 imageClassName="object-cover object-center"
@@ -117,7 +117,7 @@ export default function HomePage() {
                 Welcome to {SCHOOL_INFO.name}, {SCHOOL_INFO.locationShort}. Since{" "}
                 {SCHOOL_INFO.established}, our campus has been built around a simple conviction:
                 education should nurture both the mind and the heart, helping each student grow
-                from Nursery through Class XII with confidence and integrity.
+                from Nursery to Class XII with confidence and integrity.
               </p>
               <blockquote
                 data-animate="item"
@@ -226,7 +226,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="A Journey For Every Age"
               title="Growing together, every step of the way."
-              subtitle="Structured academic progression from Nursery through Class XII, combining foundational mastery with hands-on inquiry."
+              subtitle="Structured academic progression from Nursery to Class XII, combining foundational mastery with hands-on inquiry."
             />
           </AnimateReveal>
 
@@ -284,7 +284,7 @@ export default function HomePage() {
               <SectionHeading
                 eyebrow="Our Campus"
                 title="Space for every kind of brilliance."
-                subtitle="Authentic spaces across Devnagar where academics, digital projects, robotics, and sports come together."
+                subtitle="Authentic spaces across Haldibari where academics, digital projects, robotics, and sports come together."
               />
               <Link
                 href="/facilities"
@@ -308,7 +308,7 @@ export default function HomePage() {
             >
               <ImageMaskReveal
                 src="/picture/164381.jpg"
-                alt="Students and guests gathered in the Saint Anthony's School courtyard in Devnagar"
+                alt="Students and guests gathered in the Saint Anthony's School courtyard in Haldibari"
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 className="aspect-[16/10] lg:h-[380px] rounded-none border-0 shadow-none"
                 imageClassName="object-cover object-top"
@@ -316,7 +316,7 @@ export default function HomePage() {
               />
               <div className="p-6 sm:p-7 flex flex-col justify-between">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-slate-muted">
-                  Devnagar Campus &amp; Courtyard
+                  Haldibari Campus &amp; Courtyard
                 </p>
                 <h3 className="mt-2 font-serif text-2xl font-medium text-ink">
                   Classrooms, open courtyard, and central stage
@@ -441,7 +441,7 @@ export default function HomePage() {
                 <p className="font-semibold text-navy">What happens next</p>
                 <ul className="space-y-2 list-disc list-inside text-[13px] leading-relaxed">
                   <li>Submit your child&apos;s grade interest and contact details.</li>
-                  <li>Schedule a visit to our Devnagar campus and learning spaces.</li>
+                  <li>Schedule a visit to our Haldibari campus and learning spaces.</li>
                   <li>Complete registration and age-appropriate interaction.</li>
                 </ul>
               </div>

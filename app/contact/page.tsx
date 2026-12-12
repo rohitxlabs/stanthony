@@ -11,7 +11,7 @@ import { SCHOOL_INFO } from "@/lib/school-data";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Saint Anthony's School at Devnagar, Haldibari Hat or request a campus visit.",
+    "Contact Saint Anthony's School at Haldibari or request a campus visit.",
 };
 
 export default function ContactPage() {
@@ -19,7 +19,7 @@ export default function ContactPage() {
     <>
       <PageHero
         eyebrow="Contact & Campus Visit"
-        title="We welcome your family to Devnagar."
+        title="We welcome your family to Haldibari."
         subtitle="Reach out with questions regarding admissions, academics, or arranging a guided visit to our school."
         image="/picture/164348.jpg"
         imageAlt="Educator and student at the campus welcome arch of Saint Anthony's School"
@@ -33,7 +33,7 @@ export default function ContactPage() {
                 <SectionHeading
                   eyebrow="School Office"
                   title="Let's start a conversation."
-                  subtitle="Visit the campus office in Devnagar, Haldibari Hat or send a message using the form."
+                  subtitle="Visit the campus office in Haldibari or send a message using the form."
                 />
               </div>
 
@@ -148,7 +148,7 @@ export default function ContactPage() {
               <SectionHeading
                 eyebrow="Campus Location"
                 title="Find St. Anthony's School on the map."
-                subtitle="Plan your route to our campus in Devnagar, Haldibari Hat."
+                subtitle="Plan your route to our campus in Haldibari."
               />
             </div>
 

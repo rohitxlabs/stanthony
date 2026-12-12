@@ -11,7 +11,7 @@ import { SCHOOL_INFO } from "@/lib/school-data";
 export const metadata: Metadata = {
   title: "Facilities",
   description:
-    "Explore campus spaces at Saint Anthony's School, Devnagar: multi-story classrooms, computing projects, science and robotics demonstrations, outdoor sports grounds, and stage arts.",
+    "Explore campus spaces at Saint Anthony's School, Haldibari: multi-story classrooms, computing projects, science and robotics demonstrations, outdoor sports grounds, and stage arts.",
 };
 
 const FACILITY_SHOWCASES = [
@@ -21,9 +21,9 @@ const FACILITY_SHOWCASES = [
     eyebrow: "Campus Wings & Courtyard",
     title: "Multi-Story Classrooms & Open Courtyard",
     description:
-      "Multi-level classroom wings wrap around a sunlit central courtyard in Devnagar, supporting daily academic lessons, morning assemblies, and school-wide exhibitions.",
+      "Multi-level classroom wings wrap around a sunlit central courtyard in Haldibari, supporting daily academic lessons, morning assemblies, and school-wide exhibitions.",
     image: "/picture/164381.jpg",
-    alt: "Multi-story campus building and courtyard at Saint Anthony's School, Devnagar",
+    alt: "Multi-story campus building and courtyard at Saint Anthony's School, Haldibari",
   },
   {
     id: "computing",
@@ -59,11 +59,11 @@ const FACILITY_SHOWCASES = [
     id: "cultural-stage",
     icon: Palette,
     eyebrow: "Arts & Expression",
-    title: "Campus Courtyard Stage & Creative Arts",
+    title: " Stage & Creative Arts",
     description:
       "Open-air courtyard and indoor auditorium stages host classical dance, yoga wellness demonstrations, annual cultural programmes, and floral rangoli art.",
-    image: "/picture/164382.jpg",
-    alt: "Students performing classical dance on stage in front of the Devnagar campus building",
+    image: "/picture/164320.jpg",
+    alt: "Students performing a coordinated stage formation during an annual cultural programme",
   },
 ];
 
@@ -75,7 +75,7 @@ export default function FacilitiesPage() {
         title="Spaces built for discovery and growth."
         subtitle="Every corner of Saint Anthony's School supports hands-on learning, teamwork, athletics, and creative expression."
         image="/picture/164381.jpg"
-        imageAlt="Saint Anthony's School building and courtyard in Devnagar"
+        imageAlt="Saint Anthony's School building and courtyard in Haldibari"
       />
 
       <section className="bg-white py-16 md:py-24">
@@ -88,7 +88,9 @@ export default function FacilitiesPage() {
                 id={item.id}
                 className="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center"
               >
-                <div className={`lg:col-span-6 ${index % 2 === 1 ? "lg:order-2" : ""}`}>
+                <div
+                  className={`lg:col-span-6 ${index % 2 === 1 ? "lg:order-2" : ""}`}
+                >
                   <ImageMaskReveal
                     src={item.image}
                     alt={item.alt}
@@ -142,7 +144,7 @@ export default function FacilitiesPage() {
               <SectionHeading
                 eyebrow="See Campus In Person"
                 title="Want to learn more about our facilities?"
-                subtitle="Details on classroom sections, library resources, or student transport availability can be confirmed directly with our Devnagar school office during a campus visit."
+                subtitle="Details on classroom sections, library resources, or student transport availability can be confirmed directly with our Haldibari school office during a campus visit."
               />
             </div>
             <div className="flex flex-wrap gap-3 shrink-0">

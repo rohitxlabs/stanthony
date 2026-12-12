@@ -17,7 +17,7 @@ const EVENT_STORIES = [
     category: "INVENTIA 2.0 Expo",
     title: "Robotics & Working Models",
     description:
-      "Students across Mathematics, Biology, Chemistry, Physics, and Computer Science demonstrate motorized robotics and interactive prototypes in the Devnagar courtyard.",
+      "Students across Mathematics, Biology, Chemistry, Physics, and Computer Science demonstrate motorized robotics and interactive prototypes in the Haldibari courtyard.",
     image: "/picture/164350.jpg",
     alt: "Students demonstrating a motorized robot along a track in front of spectators",
     href: "/events?category=INVENTIA+2.0+Expo",

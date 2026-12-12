@@ -9,8 +9,8 @@ export const SCHOOL_INFO = {
   tagline: "LEARN • GROW • INSPIRE",
   established: "2015",
   grades: "Nursery to Class XII",
-  locationShort: "Devnagar, Haldibari Hat",
-  addressLine: "Devnagar, Haldibari Hat (Contact office for directions)",
+  locationShort: "Haldibari",
+  addressLine: "Haldibari (Contact office for directions)",
   hours: "Monday – Saturday • School Office Hours (Enquire for schedule)",
   emailPlaceholder: "admissions@stanthonyschool-example.edu (Placeholder)",
   phonePlaceholder: "+91 00000 00000 (Placeholder)",
@@ -30,7 +30,7 @@ export const NAV_ITEMS: NavItem[] = [
 export const KEY_HIGHLIGHTS = [
   {
     value: "2015",
-    label: "Established in Devnagar",
+    label: "Established in Haldibari",
   },
   {
     value: "Nursery–XII",
@@ -75,7 +75,7 @@ export const DIFFERENCE_PILLARS = [
     icon: "cap" as const,
     title: "Strong foundations",
     description:
-      "Clear academic progression from Nursery through Class XII with thoughtful feedback and steady guidance.",
+      "Clear academic progression from Nursery to Class XII with thoughtful feedback and steady guidance.",
   },
   {
     icon: "compass" as const,

@@ -4,6 +4,14 @@ import { useRef, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import { gsap, ScrollTrigger, useIsomorphicLayoutEffect } from "@/lib/gsap";
 
+function resetScrollToTopIfNoHash() {
+  if (typeof window === "undefined") return;
+  if (window.location.hash) return;
+  window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
+}
+
 export function PageTransition({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const wrapperRef = useRef<HTMLDivElement>(null);
@@ -19,9 +27,15 @@ export function PageTransition({ children }: { children: ReactNode }) {
       return;
     }
 
+    // Ensure every new route opens at the very top unless navigating to an anchor hash
+    resetScrollToTopIfNoHash();
+
     const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (prefersReduced) {
-      const raf = requestAnimationFrame(() => ScrollTrigger.refresh());
+      const raf = requestAnimationFrame(() => {
+        resetScrollToTopIfNoHash();
+        ScrollTrigger.refresh();
+      });
       return () => cancelAnimationFrame(raf);
     }
 
@@ -38,7 +52,10 @@ export function PageTransition({ children }: { children: ReactNode }) {
       }
     );
 
-    const raf = requestAnimationFrame(() => ScrollTrigger.refresh());
+    const raf = requestAnimationFrame(() => {
+      resetScrollToTopIfNoHash();
+      ScrollTrigger.refresh();
+    });
 
     return () => {
       cancelAnimationFrame(raf);

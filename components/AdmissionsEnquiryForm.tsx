@@ -336,7 +336,7 @@ export function AdmissionsEnquiryForm({ compact = false }: { compact?: boolean }
             disabled={isSubmitting}
             value={values.message}
             onChange={(e) => setValues({ ...values, message: e.target.value })}
-            placeholder="Share any questions regarding admissions, classes, or visiting the Devnagar campus."
+            placeholder="Share any questions regarding admissions, classes, or visiting the Haldibari campus."
             className="w-full rounded-md border border-cream-border bg-cream/35 px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-muted/70 focus:border-navy focus:bg-white focus:outline-none disabled:opacity-60"
           />
         </div>

@@ -12,7 +12,7 @@ import { EVENT_CATEGORIES, GALLERY_PHOTOS } from "@/lib/gallery-data";
 export const metadata: Metadata = {
   title: "School Gallery",
   description:
-    "View authentic campus, classroom, science exhibition, sports, and cultural celebration photographs from Saint Anthony's School, Devnagar.",
+    "View authentic campus, classroom, science exhibition, sports, and cultural celebration photographs from Saint Anthony's School, Haldibari.",
 };
 
 export default function GalleryPage() {

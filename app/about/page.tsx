@@ -17,7 +17,7 @@ import {
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Discover the heritage, vision, mission, Founder Secretary's message, leadership, four student houses, and educators of Saint Anthony's School, Devnagar, Haldibari Hat (Est. 2015).",
+    "Discover the heritage, vision, mission, Founder Secretary's message, leadership, four student houses, and educators of Saint Anthony's School, Haldibari (Est. 2015).",
 };
 
 const CORE_OBJECTIVES = [
@@ -71,7 +71,7 @@ export default function AboutPage() {
               <p data-animate="item" className="text-[15px] sm:text-base leading-relaxed text-slate-body">
                 Established in {SCHOOL_INFO.established}, {SCHOOL_INFO.name} at{" "}
                 {SCHOOL_INFO.locationShort} guides students from their earliest steps in Nursery
-                through Class XII. Across sunlit classroom wings, courtyard gatherings, and working
+                to Class XII. Across sunlit classroom wings, courtyard gatherings, and working
                 model exhibitions, learners are encouraged to question thoughtfully and take pride in
                 their effort.
               </p>
@@ -122,7 +122,7 @@ export default function AboutPage() {
             <div className="lg:col-span-5">
               <ImageMaskReveal
                 src="/picture/principal.jpg"
-                alt="Founder Secretary of Saint Anthony's School at her desk in Devnagar"
+                alt="Founder Secretary of Saint Anthony's School at her desk in Haldibari"
                 sizes="(max-width: 1024px) 100vw, 42vw"
                 className="aspect-[4/3] rounded-xl border border-cream-border shadow-[0_8px_28px_rgba(16,42,67,0.08)]"
                 imageClassName="object-cover object-center"
@@ -239,7 +239,7 @@ export default function AboutPage() {
             <SectionHeading
               eyebrow="Why Choose Saint Anthony's"
               title="Small moments. Lifelong impact."
-              subtitle="Six pillars shaping everyday student life from Nursery through Class XII."
+              subtitle="Six pillars shaping everyday student life from Nursery to Class XII."
             />
           </AnimateReveal>
 

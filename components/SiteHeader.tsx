@@ -18,6 +18,13 @@ export function SiteHeader() {
   const isHome = pathname === "/";
   const showHeader = !isHome || navRevealed;
 
+  const handleNavClick = (href: string) => {
+    setMobileOpen(false);
+    if (!href.includes("#") && typeof window !== "undefined") {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    }
+  };
+
   useEffect(() => {
     if (!mobileOpen) return;
     const onKeyDown = (e: KeyboardEvent) => {
@@ -55,6 +62,7 @@ export function SiteHeader() {
         <div className="flex h-16 md:h-[72px] items-center justify-between gap-4">
           <Link
             href="/"
+            onClick={() => handleNavClick("/")}
             tabIndex={showHeader ? undefined : -1}
             className="flex items-center gap-3 group shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy rounded-md"
           >
@@ -87,6 +95,7 @@ export function SiteHeader() {
                 <Link
                   key={item.href}
                   href={item.href}
+                  onClick={() => handleNavClick(item.href)}
                   tabIndex={showHeader ? undefined : -1}
                   className={`relative px-3 py-2 text-[13px] font-medium rounded-md transition-colors after:content-[''] after:absolute after:left-3 after:right-3 after:bottom-1 after:h-[1.5px] after:bg-navy after:origin-left after:transition-transform after:duration-300 ${
                     active
@@ -147,7 +156,7 @@ export function SiteHeader() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  onClick={() => setMobileOpen(false)}
+                  onClick={() => handleNavClick(item.href)}
                   className={`px-3.5 py-2.5 rounded-md text-sm font-medium transition-colors ${
                     active
                       ? "bg-cream text-navy font-semibold"
